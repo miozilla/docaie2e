@@ -17,3 +17,7 @@ docaie2e : | End-to-End Data Capture Pipeline |  Document AI, Process Invoices, 
 ...ci/cd in progress
 
 ![docaie2e000.png](./media/docaie2e000.png)
+
+## Related Project
+- ![AnyCompany Consulting Streamline Document Processing](https://github.com/miozilla/aifc01d1)
+- ![Comprehend Textract Translate Transcribe Polly SageMaker AI](https://github.com/miozilla/ct3p)
